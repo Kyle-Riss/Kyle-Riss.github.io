@@ -442,6 +442,59 @@ img.ico.brand {
   flex-wrap: wrap;
 }
 .pub-links a { color: var(--link); font-weight: 500; }
+.pub-group { padding: 0; }
+.pub-group details { padding: 18px 0; }
+.pub-group summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  cursor: pointer;
+  list-style: none;
+}
+.pub-group summary::-webkit-details-marker { display: none; }
+.pub-group summary::after {
+  content: "+";
+  flex: 0 0 auto;
+  color: var(--accent);
+  font-size: 1.35rem;
+  line-height: 1;
+}
+.pub-group details[open] summary::after { content: "−"; }
+.pub-group summary .pub-status,
+.pub-group summary .pub-title { display: block; }
+.pub-count {
+  margin-left: auto;
+  color: var(--text-faint);
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+.pub-group-content {
+  margin-top: 16px;
+  border-top: 1px solid var(--border);
+}
+.pub-group-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+.pub-group-entry:last-child { padding-bottom: 0; border-bottom: 0; }
+.pub-group-entry .pub-status { margin-bottom: 4px; }
+.pub-group-entry .pub-title { margin-bottom: 2px; }
+.pub-group-entry > a {
+  flex: 0 0 auto;
+  color: var(--link);
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+@media (max-width: 560px) {
+  .pub-count { display: none; }
+  .pub-group-entry { align-items: flex-start; flex-direction: column; gap: 8px; }
+}
 
 /* ============================================================
    Timeline
