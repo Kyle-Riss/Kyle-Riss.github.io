@@ -1,48 +1,27 @@
-# Kyle-Riss.github.io
+# Ma-VLA.github.io
 
-Personal academic website for **Yubeen Ha** — undergraduate researcher (Kangnam University) working on Vision-Language-Action (VLA) models and robot manipulation.
+GitHub Pages site for the FlowBridge / Ma-VLA research portfolio.
+Hosted at: https://ma-vla.github.io
 
-Live site: https://kyle-riss.github.io
+## Upload steps
 
-## Stack
+1. Create a new public repository named **`Ma-VLA.github.io`** under the `Ma-VLA` account
+   (the repo name must match the account name exactly, including the hyphen)
+2. Upload all files in this folder to the repository root
+3. Go to **Settings → Pages**
+4. Set **Deploy from a branch**
+5. Select **main** and **/(root)**
+6. Wait 1-2 minutes and open https://ma-vla.github.io
 
-Plain static HTML/CSS/JS, no build step.
+## Included files
 
-- `index.html` — page content and structure
-- `style.css` — design system, layout, light/dark themes
-- `script.js` — theme toggle (with `localStorage` persistence) and footer year
+- `index.html` — main landing page
+- `style.css` — site styles
+- `script.js` — dark mode toggle
 
-## Local preview
+## Notes
 
-```bash
-python3 -m http.server 8000
-# then open http://localhost:8000
-```
-
-## Deploy (GitHub Pages)
-
-1. Push to the `main` branch of `Kyle-Riss/Kyle-Riss.github.io`.
-2. Repo → **Settings → Pages**.
-3. **Build and deployment → Source**: `Deploy from a branch`.
-4. Branch: `main`, folder: `/ (root)`.
-5. Wait 1–2 minutes, then open https://kyle-riss.github.io.
-
-## Editing
-
-All content lives in `index.html`, organized by section:
-
-- Hero (`#top`)
-- About (`#about`)
-- Research interests (`#research`) — includes a callout linking to the FlowBridge project page
-- Selected projects (`#projects`)
-- Publications (`#publications`)
-- Experience & education (`#experience`)
-- Contact (`#contact`)
-
-Colors, fonts, and spacing are controlled by CSS custom properties at the top of `style.css` (under `:root` / `[data-theme="dark"]`).
-
-## Related
-
-- Research project page: https://ma-vla.github.io
-- GitHub: https://github.com/Kyle-Riss
-- Hugging Face: https://huggingface.co/Kyle-Riss
+- Project links (code repos, Hugging Face dataset) inside the page point to the
+  `Kyle-Riss` account on purpose — only the hosting location changed.
+- You can later add: `assets/hero.jpg`, pipeline image, demo video links,
+  publication section.
