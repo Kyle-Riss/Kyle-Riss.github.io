@@ -1,6 +1,6 @@
 # Ma-VLA.github.io
 
-GitHub Pages site for the FlowBridge / Ma-VLA research portfolio.
+GitHub Pages site for the Ma-VLA research portfolio.
 Hosted at: https://ma-vla.github.io
 
 ## Upload steps
