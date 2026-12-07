@@ -1,6 +1,6 @@
 # Kyle-Riss.github.io
 
-Personal academic website for **Yubeen Ha** — undergraduate researcher (Kangnam University) working on Vision-Language-Action (VLA) models and robot manipulation.
+Personal academic website for **Yubeen Ha** — incoming M.S. student at Hanyang University ERICA (March 2027), with a confirmed placement in the Human-centered Physical Intelligence (HPI) Lab, advised by Prof. Sujin Jang. Research focuses on Vision-Language-Action (VLA) models and robot manipulation.
 
 Live site: https://kyle-riss.github.io
 
@@ -9,8 +9,8 @@ Live site: https://kyle-riss.github.io
 Plain static HTML/CSS/JS, no build step.
 
 - `index.html` — page content and structure
-- `style.css` — design system, layout, light/dark themes
-- `script.js` — theme toggle (with `localStorage` persistence) and footer year
+- `style.css` — colors, typography, and responsive layout
+- `script.js` — current footer year
 
 ## Local preview
 
@@ -33,13 +33,17 @@ All content lives in `index.html`, organized by section:
 
 - Hero (`#top`)
 - About (`#about`)
-- Research interests (`#research`) — includes a callout linking to the FlowBridge project page
+- Research interests (`#research`) — includes a callout linking to the Ma-VLA research program
 - Selected projects (`#projects`)
 - Publications (`#publications`)
 - Experience & education (`#experience`)
 - Contact (`#contact`)
 
-Colors, fonts, and spacing are controlled by CSS custom properties at the top of `style.css` (under `:root` / `[data-theme="dark"]`).
+Colors, fonts, and spacing are controlled in `style.css`, with color variables under `:root`.
+
+Publication titles, authors, venues, and research links follow https://ma-vla.github.io/publications.html (checked December 7, 2026). Lab and advisor names follow https://hpi-lab.org/ and https://hpi-lab.org/people/. The incoming status, March 2027 start, and confirmed lab placement were supplied by Yubeen Ha.
+
+Published paper titles link to verified article records where available: JKSCI → KCI (`ART003405867`), KSCI → DBpia (`NODE12931567`). For ICCR 2026 (T055), the author supplied the 9-page paper and 12-slide presentation, hosted as `assets/papers/iccr-2026-t055-lora-merge-defects.pdf` and `assets/presentations/iccr-2026-t055-presentation.pdf`. These are the only newly added PDFs; the existing KSCI presentation remains available.
 
 ## Related
 

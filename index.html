@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Yubeen Ha</title>
-  <meta name="description" content="Yubeen Ha — Undergraduate researcher working on Vision-Language-Action (VLA) models and robot manipulation." />
+  <meta name="description" content="Yubeen Ha — Incoming M.S. student at Hanyang University ERICA, HPI Lab (March 2027), researching Vision-Language-Action models and robot manipulation." />
   <meta name="author" content="Yubeen Ha" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Yubeen Ha" />
-  <meta property="og:description" content="Undergraduate researcher working on Vision-Language-Action (VLA) models and robot manipulation." />
+  <meta property="og:description" content="Incoming M.S. student at Hanyang University ERICA, HPI Lab (March 2027), researching Vision-Language-Action models and robot manipulation." />
   <meta property="og:url" content="https://kyle-riss.github.io/" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -43,14 +43,15 @@
           <p class="eyebrow">Vision-Language-Action · Robot Manipulation</p>
           <h1>Yubeen Ha</h1>
           <p class="lede">
-            I am an undergraduate researcher at <a class="inline-link" href="https://www.kangnam.ac.kr/" target="_blank" rel="noopener noreferrer">Kangnam University</a>,
-            working as a research intern on Vision-Language-Action (VLA) models for real-world
-            robot manipulation. My current focus is connecting frozen vision-language priors
-            with robot-specific action heads, with a Dobot E6 manipulator as the primary embodiment.
+            I am an incoming M.S. student at <a class="inline-link" href="https://www.hanyang.ac.kr/" target="_blank" rel="noopener noreferrer">Hanyang University ERICA</a>,
+            starting in March 2027. I will join the
+            <a class="inline-link" href="https://hpi-lab.org/" target="_blank" rel="noopener noreferrer">Human-centered Physical Intelligence (HPI) Lab</a>,
+            under the supervision of <a class="inline-link" href="https://hpi-lab.org/people/" target="_blank" rel="noopener noreferrer">Prof. Sujin Jang</a>.
           </p>
           <p class="lede">
-            I am broadly interested in scalable robot learning, embodiment transfer,
-            and bridging semantic task understanding with executable control.
+            I research Vision-Language-Action (VLA) models for real-world robot manipulation,
+            from adapting pretrained policies on the Dobot E6 to scene-text grounding
+            and reliable deployment on the xArm6.
           </p>
 
           <ul class="hero-links" aria-label="Primary links">
@@ -93,11 +94,15 @@
           <dl class="meta-list">
             <div>
               <dt>Role</dt>
-              <dd>Research Intern</dd>
+              <dd>Incoming M.S. Student<br><span class="muted small">Starting March 2027</span></dd>
             </div>
             <div>
               <dt>Affiliation</dt>
-              <dd>Kangnam University</dd>
+              <dd>Hanyang University ERICA<br><a href="https://hpi-lab.org/" target="_blank" rel="noopener noreferrer">HPI Lab</a></dd>
+            </div>
+            <div>
+              <dt>Advisor</dt>
+              <dd><a href="https://hpi-lab.org/people/" target="_blank" rel="noopener noreferrer">Prof. Sujin Jang</a></dd>
             </div>
             <div>
               <dt>Focus</dt>
@@ -121,17 +126,17 @@
         </header>
         <div class="section-body prose">
           <p>
-            I am a senior undergraduate at Kangnam University majoring in Computer Engineering
-            with a double major in Data Science (AI track). I work at the intersection of
-            machine learning and robotics, with a focus on adapting large pretrained
-            vision-language models for embodied control.
+            My background is in Computer Engineering and Data Science (AI track) at
+            <a href="https://www.kangnam.ac.kr/" target="_blank" rel="noopener noreferrer">Kangnam University</a>.
+            Through the <a href="https://ma-vla.github.io/" target="_blank" rel="noopener noreferrer">Ma-VLA research program</a>,
+            I study how pretrained robot policies can be adapted to new hardware and
+            carried from training into physical execution.
           </p>
           <p>
-            My research interests are practical and systems-oriented:
-            how can we reuse the rich priors inside frozen VLMs while learning small,
-            robot-specific policies that actually run in real time on real hardware?
-            I care about reproducible pipelines — from teleoperation and data collection,
-            to flow-matched action heads, to deploying on edge devices like the Jetson AGX Orin.
+            My work spans layer-selective parameter-efficient fine-tuning, demonstration
+            collection, scene-text grounding, and preserving policy behavior across
+            JAX and PyTorch runtimes. I care about reproducible pipelines that connect
+            learning with real-time robot control on devices such as the Jetson AGX Orin.
           </p>
         </div>
       </div>
@@ -148,29 +153,29 @@
           <ul class="topic-list">
             <li>
               <h3>Vision-Language-Action Models</h3>
-              <p>Reusing frozen vision-language priors and learning robot-specific action heads from demonstration data.</p>
+              <p>Adapting pretrained policies with layer-selective fine-tuning and LoRA for embodied control.</p>
             </li>
             <li>
               <h3>Robot Manipulation</h3>
               <p>Pick-and-place and tool-use policies for 6-DoF arms; teleoperation, demonstration collection, and policy deployment.</p>
             </li>
             <li>
-              <h3>Embodiment Transfer</h3>
-              <p>Designing pipelines that scale from one robot platform to another without retraining the entire stack.</p>
+              <h3>Scene-Text Grounding</h3>
+              <p>Studying how manipulation policies use text in the scene to select task destinations.</p>
             </li>
             <li>
               <h3>Real-World Deployment</h3>
-              <p>Real-time inference and control on edge devices (Jetson AGX Orin) with ROS2 communication.</p>
+              <p>Preserving policy behavior across frameworks and connecting edge inference to ROS2 robot control.</p>
             </li>
           </ul>
 
           <aside class="callout">
             <div>
               <p class="callout-eyebrow">Currently working on</p>
-              <h3 class="callout-title">FlowBridge — Flow-Matched Manipulation VLA</h3>
+              <h3 class="callout-title">Ma-VLA — From Policy Adaptation to Physical Execution</h3>
               <p class="callout-text">
-                A manipulation-focused VLA that connects frozen vision-language priors with a
-                robot-specific action head, currently targeting the Dobot E6 with a suction gripper.
+                A continuing research program spanning Dobot E6 policy adaptation,
+                xArm6 scene-text grounding, and faithful JAX-to-PyTorch deployment.
               </p>
             </div>
             <a class="callout-link" href="https://ma-vla.github.io/" target="_blank" rel="noopener noreferrer">
@@ -196,9 +201,31 @@
                 <span class="year">2026 — Present</span>
               </div>
               <div class="project-body">
-                <h3><a href="https://ma-vla.github.io/" target="_blank" rel="noopener noreferrer">FlowBridge (MaVLA)</a></h3>
-                <p>Flow-Matched Manipulation VLA for scalable robot embodiments. Connects frozen vision-language priors with a robot-specific action head; currently deployed on Dobot E6 with Jetson AGX Orin real-time inference. Spans data collection, action-head training, and real-world control transfer.</p>
+                <h3><a href="https://ma-vla.github.io/projects/flowbridge.html" target="_blank" rel="noopener noreferrer">Ma-VLA · Dobot E6 Policy Adaptation</a></h3>
+                <p>Layer-selective adaptation of a pretrained π0.5 policy for the Dobot Magician E6, from demonstration collection to deployment on Jetson AGX Orin. This stage led to the KSCI conference paper and JKSCI journal article.</p>
                 <p class="project-stack">Python · PyTorch · ROS2 · Jetson AGX Orin · Dobot E6 · Hugging Face</p>
+              </div>
+            </li>
+            <li class="project-row">
+              <div class="project-meta">
+                <span class="tag">In Progress</span>
+                <span class="year">2026 — Present</span>
+              </div>
+              <div class="project-body">
+                <h3><a href="https://ma-vla.github.io/projects/e7-xarm6-policy.html" target="_blank" rel="noopener noreferrer">Scene-Text Grounding on xArm6</a></h3>
+                <p>Investigating how a VLA policy reads shelf signs to choose book-placement destinations, including decision-window oversampling and the interfaces between data collection, training, and robot execution. Manuscript in preparation.</p>
+                <p class="project-stack">π0.5 · LoRA · xArm6 · Scene Text · ROS2</p>
+              </div>
+            </li>
+            <li class="project-row">
+              <div class="project-meta">
+                <span class="tag">ICCR 2026</span>
+                <span class="year">2026</span>
+              </div>
+              <div class="project-body">
+                <h3><a href="https://ma-vla.github.io/projects/e7-stage3-log.html" target="_blank" rel="noopener noreferrer">Faithful JAX-to-PyTorch VLA Deployment</a></h3>
+                <p>Detecting silent changes introduced by LoRA weight merging during framework conversion, with equation-derived lowering and parity checks before robot deployment.</p>
+                <p class="project-stack">JAX · PyTorch · LoRA · xArm6 · Jetson AGX Orin</p>
               </div>
             </li>
           </ul>
@@ -215,41 +242,52 @@
         </header>
         <div class="section-body">
           <ul class="pub-list">
-            <li class="pub-item pub-group">
-              <div class="pub-group-content">
-                <article class="pub-group-entry">
-                  <p class="pub-status">Conference Paper · KCI</p>
-                  <h3 class="pub-title">VLA Conference Paper</h3>
-                  <p class="pub-authors"><strong>Yubeen Ha</strong></p>
-                  <p class="pub-links">
-                    <a href="assets/papers/vla-conference-paper.pdf" target="_blank" rel="noopener noreferrer">Paper PDF</a>
-                  </p>
-                </article>
-                <article class="pub-group-entry">
-                  <p class="pub-status">Conference Presentation</p>
-                  <h3 class="pub-title">VLA Transfer Conference Deck</h3>
-                  <p class="pub-venue">KSCI 제74회 하계학술대회 · 제34권 제2호 부록 · p. 1</p>
-                  <p class="pub-links">
-                    <a href="assets/presentations/vla-transfer-conference-deck.pdf" target="_blank" rel="noopener noreferrer">Presentation PDF</a>
-                  </p>
-                </article>
-              </div>
+            <li class="pub-item">
+              <p class="pub-status">Journal Article · Published</p>
+              <h3 class="pub-title"><a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003405867" target="_blank" rel="noopener noreferrer">Layer-Selective PEFT of Pi-Zero VLA for Trajectory Prediction and Control on Cross-Embodiment Robot Arms</a></h3>
+              <p class="pub-authors"><strong>Yubeen Ha</strong>, In-Yeop Choi</p>
+              <p class="pub-venue">Journal of the Korea Society of Computer and Information (JKSCI), 31(11), 167–180, 2026</p>
+              <p class="pub-links">
+                <a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003405867" target="_blank" rel="noopener noreferrer">KCI</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://github.com/Kyle-Riss/layer-selective-peft-vla" target="_blank" rel="noopener noreferrer">Code</a>
+              </p>
+            </li>
+            <li class="pub-item">
+              <p class="pub-status">Conference Paper · Published</p>
+              <h3 class="pub-title"><a href="assets/papers/iccr-2026-t055-lora-merge-defects.pdf" target="_blank" rel="noopener noreferrer">Detecting and Correcting Silent LoRA Merge Defects in Cross-Framework VLA Deployment via Equation-Derived Lowering</a></h3>
+              <p class="pub-authors"><strong>Yubeen Ha</strong>, In-Yeop Choi</p>
+              <p class="pub-venue">8th International Conference on Control and Robotics (ICCR), Tokyo, Japan, December 11–13, 2026 · T055</p>
+              <p class="pub-links">
+                <a href="assets/papers/iccr-2026-t055-lora-merge-defects.pdf" target="_blank" rel="noopener noreferrer">Paper PDF</a>
+                <span aria-hidden="true">·</span>
+                <a href="assets/presentations/iccr-2026-t055-presentation.pdf" target="_blank" rel="noopener noreferrer">Presentation PDF</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://github.com/Kyle-Riss/peft-lora-fold" target="_blank" rel="noopener noreferrer">Code</a>
+              </p>
+            </li>
+            <li class="pub-item">
+              <p class="pub-status">Conference Paper · Presented &amp; Published</p>
+              <h3 class="pub-title" lang="ko"><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931567" target="_blank" rel="noopener noreferrer">VLA 모델의 국소 미세조정을 이용한 이기종 로봇팔 궤적 예측 및 ROS 기반 제어</a></h3>
+              <p class="pub-authors"><strong>Yubeen Ha</strong>, In-Yeop Choi</p>
+              <p class="pub-venue">KSCI Summer Conference Proceedings, 34(2), 1–4, July 2026</p>
+              <p class="pub-links">
+                <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12931567" target="_blank" rel="noopener noreferrer">DBpia</a>
+                <span aria-hidden="true">·</span>
+                <a href="assets/presentations/vla-transfer-conference-deck.pdf" target="_blank" rel="noopener noreferrer">Presentation PDF</a>
+              </p>
             </li>
             <li class="pub-item">
               <p class="pub-status">In preparation</p>
-              <h3 class="pub-title">FlowBridge: Flow-Matched Manipulation VLA for Scalable Robot Embodiments</h3>
-              <p class="pub-authors"><strong>Yubeen Ha</strong> et al.</p>
-              <p class="pub-venue">Preprint coming soon · 2026</p>
+              <h3 class="pub-title">Decision-Window Oversampling for Scene-Text Grounding Vision-Language-Action Policies</h3>
+              <p class="pub-authors"><strong>Yubeen Ha</strong>, In-Yeop Choi</p>
+              <p class="pub-venue">Manuscript in preparation</p>
               <p class="pub-links">
-                <a href="https://ma-vla.github.io/" target="_blank" rel="noopener noreferrer">Project page</a>
-                <span aria-hidden="true">·</span>
-                <a href="https://github.com/Kyle-Riss/6DOF-VLA" target="_blank" rel="noopener noreferrer">Code</a>
-                <span aria-hidden="true">·</span>
-                <a href="https://huggingface.co/datasets/Kyle-Riss/dobot_e6_pick_place_random_v1" target="_blank" rel="noopener noreferrer">Dataset</a>
+                <a href="https://ma-vla.github.io/projects/e7-xarm6-policy.html" target="_blank" rel="noopener noreferrer">Project page</a>
               </p>
             </li>
           </ul>
-          <p class="muted small">More publications coming as the work progresses.</p>
+          <p class="muted small"><a href="https://ma-vla.github.io/publications.html" target="_blank" rel="noopener noreferrer">Full publication record and research materials →</a></p>
         </div>
       </div>
     </section>
@@ -264,10 +302,17 @@
         <div class="section-body">
           <ol class="timeline">
             <li>
+              <div class="timeline-when">March 2027<br><span class="small">Incoming</span></div>
+              <div class="timeline-what">
+                <h3>M.S. · Hanyang University ERICA</h3>
+                <p>Incoming master's student, starting in March 2027 at the <a href="https://hpi-lab.org/" target="_blank" rel="noopener noreferrer">Human-centered Physical Intelligence (HPI) Lab</a>. Advisor: <a href="https://hpi-lab.org/people/" target="_blank" rel="noopener noreferrer">Prof. Sujin Jang</a>.</p>
+              </div>
+            </li>
+            <li>
               <div class="timeline-when">2026 — Present</div>
               <div class="timeline-what">
                 <h3>Research Intern · Vision-Language-Action</h3>
-                <p>Working on FlowBridge: a manipulation VLA targeting the Dobot E6 platform. Responsibilities span data collection, action-head training, and real-world deployment on Jetson AGX Orin.</p>
+                <p>Ma-VLA research at Kangnam University with Prof. In-Yeop Choi: pretrained policy adaptation, demonstration collection, scene-text grounding, and deployment on Dobot E6 and xArm6 platforms.</p>
               </div>
             </li>
             <li>
@@ -339,7 +384,7 @@
   <footer class="site-footer">
     <div class="container footer-wrap">
       <p>© <span id="year">2026</span> Yubeen Ha</p>
-      <p class="muted small">Last updated <time datetime="2026-04">April 2026</time></p>
+      <p class="muted small">Last updated <time datetime="2026-12-07">December 7, 2026</time></p>
     </div>
   </footer>
 
