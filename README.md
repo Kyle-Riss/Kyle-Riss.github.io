@@ -52,7 +52,7 @@ Education is listed together, with the incoming March 2027 master's entry immedi
 
 Award dates and results follow the author's two-page `수상내역.pdf` (Computer Engineering Academic Festival, 최우수상, November 13, 2025; Artificial Intelligence Academic Festival, 장려상, November 25, 2025) and the linked Kangnam University news report (LI-BOT, 대상, November 27, 2026). Team Leader roles for every award were explicitly supplied by Yubeen Ha. Award and competition names are English renderings of the Korean source names.
 
-Award project descriptions and evidence are collapsed under “Details & evidence.” LI-BOT links to the official university news report and award photo. SignGlove links to the official department award record (`encMenuBoardSeq=52108889e57981122b6623966eeeb95f`). The supplied certificate PDF is hosted at `assets/awards/2025-academic-festival-certificates.pdf`; page 1 supports SignGlove and page 2 supports the AI festival award. Official web records take priority, with the certificates available on click.
+Award project descriptions and evidence are collapsed under “Details & evidence.” LI-BOT links to the official university news report and award photo. SignGlove links to the official department award record (`encMenuBoardSeq=52108889e57981122b6623966eeeb95f`), and the AI festival award links to its official department record (`encMenuBoardSeq=7deaba866304b17a0786adc6a81400ca`). The supplied certificate PDF is hosted at `assets/awards/2025-academic-festival-certificates.pdf`; page 1 supports SignGlove and page 2 supports the AI festival award. Official web records take priority, with the certificates available on click.
 
 ## Related
 
