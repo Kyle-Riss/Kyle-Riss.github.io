@@ -37,6 +37,7 @@ All content lives in `index.html`, organized by section:
 - Selected projects (`#projects`)
 - Publications (`#publications`)
 - Experience & education (`#experience`)
+- Honors & awards (`#awards`)
 - Contact (`#contact`)
 
 Colors, fonts, and spacing are controlled in `style.css`, with color variables under `:root`.
@@ -48,6 +49,8 @@ Published paper titles link to verified article records where available: JKSCI �
 The ICCR journal extension is listed separately as in preparation for submission to IEEE Transactions on Automation Science and Engineering (T-ASE), as supplied by Yubeen Ha. Its current title is explicitly a working title; its author list and draft PDF are not yet specified. The entry links to the conference version.
 
 Education is listed together, with the incoming March 2027 master's entry immediately above the 2020–2026 bachelor's entry, followed by undergraduate research experience. The master's field was supplied as 로봇인공지능융합공학 and rendered as “Robotics and AI Convergence Engineering”; an official English program name was not independently confirmed.
+
+Award dates and results follow the author's two-page `수상내역.pdf` (Computer Engineering Academic Festival, 최우수상, November 13, 2025; Artificial Intelligence Academic Festival, 장려상, November 25, 2025) and the linked Kangnam University news report (LI-BOT, 대상, November 27, 2026). Team Leader roles for every award were explicitly supplied by Yubeen Ha. Award and competition names are English renderings of the Korean source names. The certificate PDF is used as a source and is not hosted on this website.
 
 ## Related
 
