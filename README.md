@@ -47,6 +47,8 @@ Published paper titles link to verified article records where available: JKSCI �
 
 The ICCR journal extension is listed separately as in preparation for submission to IEEE Transactions on Automation Science and Engineering (T-ASE), as supplied by Yubeen Ha. Its current title is explicitly a working title; its author list and draft PDF are not yet specified. The entry links to the conference version.
 
+Education is listed together, with the incoming March 2027 master's entry immediately above the 2020–2026 bachelor's entry, followed by undergraduate research experience. The master's field was supplied as 로봇인공지능융합공학 and rendered as “Robotics and AI Convergence Engineering”; an official English program name was not independently confirmed.
+
 ## Related
 
 - Research project page: https://ma-vla.github.io
