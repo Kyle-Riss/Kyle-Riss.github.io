@@ -45,6 +45,8 @@ Publication titles, authors, venues, and research links follow https://ma-vla.gi
 
 Published paper titles link to verified article records where available: JKSCI → KCI (`ART003405867`), KSCI → DBpia (`NODE12931567`). For ICCR 2026 (T055), the author supplied the 9-page paper and 12-slide presentation, hosted as `assets/papers/iccr-2026-t055-lora-merge-defects.pdf` and `assets/presentations/iccr-2026-t055-presentation.pdf`. These are the only newly added PDFs; the existing KSCI presentation remains available.
 
+The ICCR journal extension is listed separately as in preparation, as supplied by Yubeen Ha. Its current title is explicitly a working title; its journal, author list, and draft PDF are not yet specified. The entry links to the conference version.
+
 ## Related
 
 - Research project page: https://ma-vla.github.io
